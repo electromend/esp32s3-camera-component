@@ -1,0 +1,43 @@
+Project-LCD-Castom-Test1
+│
+├── CMakeLists.txt
+├── sdkconfig
+├── sdkconfig.defaults
+│
+├── main
+│   ├── main.c
+│   └── CMakeLists.txt
+│
+├── components
+│   │
+│   ├── memory_manager
+│   │   ├── CMakeLists.txt
+│   │   ├── include
+│   │   │      memory_manager.h
+│   │   └── src
+│   │          memory_manager.c
+│   │
+│   ├── camera
+│   │   ├── CMakeLists.txt
+│   │   ├── include
+│   │   │      camera.h
+│   │   └── src
+│   │          camera.c
+│   │
+│   ├── lcd
+│   │
+│   ├── lvgl_port
+│   │
+│   ├── ai
+│   │
+│   ├── system
+│   │
+│   └── drivers
+│
+├── config
+│   │
+│   └── project_config.h
+│
+├── managed_components
+│
+└── build

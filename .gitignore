@@ -1,0 +1,14 @@
+build/
+.vscode/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+board_config.h
+.clangd
+.devcontainer/
+.vscode/
+dependencies.lock
+
+.devcontainer/
+.clangd

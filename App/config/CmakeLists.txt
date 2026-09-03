@@ -1,0 +1,12 @@
+
+idf_component_register(
+
+    INCLUDE_DIRS
+        "Inc"
+    REQUIRES 
+
+        driver 
+        esp_common
+        esp32-camera 
+        esp_system 
+)
